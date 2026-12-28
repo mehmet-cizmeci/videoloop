@@ -1,0 +1,2 @@
+- Yeni paket adı: io.github.mehmet_cizmeci.videoloop. Ayrı uygulama olarak kurulur; yeniden ayarlayıp eskisini kaldırın
+- MIT lisansıyla yayınlandı

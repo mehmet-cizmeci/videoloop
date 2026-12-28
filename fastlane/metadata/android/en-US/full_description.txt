@@ -1,0 +1,21 @@
+Video Döngü ("Video Loop") turns a phone or tablet into a simple video screen for children. It plays all videos in a folder you choose, shuffled and in an endless loop, and keeps the child inside the player.
+
+The user interface is in Turkish.
+
+<b>Features</b>
+<ul>
+<li>Endless shuffled playback of a folder: mp4, mkv, 3gp, webm, mov, avi (codecs supported by the device)</li>
+<li>Child lock: touches do nothing while locked; tap the screen 5 times quickly to unlock</li>
+<li>Automatic lock after 30 seconds without a touch (adjustable)</li>
+<li>Starts when the device boots or the charger is plugged in; stops and turns the screen off 30 seconds after unplugging</li>
+<li>Works with Bluetooth remotes, headsets and car media buttons</li>
+</ul>
+
+<b>Permissions</b>
+<ul>
+<li>Display over other apps: keeps the locked video on top of everything</li>
+<li>Device administrator (lock screen only): turns the screen off when the charger is unplugged. Disable it in the system settings before uninstalling the app</li>
+<li>Close background apps: used only if you accept the optional system optimisation</li>
+</ul>
+
+The app has no internet permission, no ads and no tracking.

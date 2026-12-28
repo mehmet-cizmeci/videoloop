@@ -1,0 +1,2 @@
+- New application ID: io.github.mehmet_cizmeci.videoloop. It installs as a separate app; set it up again and remove the old one
+- Released under the MIT license

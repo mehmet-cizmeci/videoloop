@@ -10,15 +10,15 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.videoloop"
+        applicationId = "io.github.mehmet_cizmeci.videoloop"
         minSdk = 26
         targetSdk = 34
-        versionCode = 6
-        versionName = "1.4"
+        versionCode = 7
+        versionName = "1.5"
     }
 
     // Yayın imzası: anahtar ve parolalar depo dışında (%USERPROFILE%\.imza\videoloop-imza.properties,
-    // VIDEOLOOP_IMZA ortam değişkeniyle değiştirilebilir). Yoksa debug anahtarı kullanılır. Bkz. docs/IMZALAMA.md
+    // VIDEOLOOP_IMZA ortam değişkeniyle değiştirilebilir). Yoksa release APK imzasız çıkar. Bkz. docs/IMZALAMA.md
     val imzaDosyasi = file(
         System.getenv("VIDEOLOOP_IMZA") ?: "${System.getProperty("user.home")}/.imza/videoloop-imza.properties"
     )
@@ -31,14 +31,20 @@ android {
             keyPassword = imza.getProperty("keyPassword")
         }
     } else {
-        logger.warn("UYARI: Yayın anahtarı yok ($imzaDosyasi); release APK debug anahtarıyla imzalanacak.")
+        logger.warn("UYARI: Yayın anahtarı yok ($imzaDosyasi); release APK imzasız olacak.")
     }
 
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.findByName("yayin") ?: signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.findByName("yayin")
         }
+    }
+
+    // Google Play'e özel şifreli bağımlılık listesi APK'ya eklenmez (F-Droid kabul etmez)
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
 
     compileOptions {

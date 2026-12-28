@@ -8,8 +8,8 @@ Proje iki ayrı uygulamadan oluşur:
 
 | Uygulama | Klasör | Android sürümü | Paket adı | İndir |
 |---|---|---|---|---|
-| **Video Döngü (Android 4+)** | `app_legacy/` | Android 4.4 KitKat ve üstü | `com.example.videoloop.legacy` | [Releases](../../releases) → `VideoDongu-Android4.4+.apk` |
-| **Video Döngü** | `app/` | Android 8.0 Oreo ve üstü | `com.example.videoloop` | [Releases](../../releases) → `VideoDongu-Android8+.apk` |
+| **Video Döngü (Android 4+)** | `app_legacy/` | Android 4.4 KitKat ve üstü | `io.github.mehmet_cizmeci.videoloop.legacy` | [Releases](../../releases) → `VideoDongu-Android4.4+.apk` |
+| **Video Döngü** | `app/` | Android 8.0 Oreo ve üstü | `io.github.mehmet_cizmeci.videoloop` | [Releases](../../releases) → `VideoDongu-Android8+.apk` |
 
 > **Hangisini kurmalıyım?** Cihazınız Android 8 veya daha yeniyse **Android 8+** sürümünü kurun.
 > Android 4.4 – 7.x cihazlar için **Android 4+** sürümünü kurun. İki uygulama aynı cihaza birlikte de kurulabilir.
@@ -89,6 +89,11 @@ Klasör seçici veya başka bir pencere açıkken otomatik kilit beklemeye alın
 > `d5:b4:81:9f:d5:03:7c:74:fa:4b:17:19:08:4d:b9:6b:00:cd:d2:ed:2d:67:af:bb:50:e3:0a:c0:55:b3:10:e3`
 > ([doğrulama ve ayrıntılar](docs/IMZALAMA.md)). Uygulama Google Play'de değildir; Play Protect bir uyarı gösterebilir.
 
+> **v1.4 ve öncesinden geçiş:** v1.5'te uygulamanın paket adı değişti (`com.example.videoloop` →
+> `io.github.mehmet_cizmeci.videoloop`). Android bunu ayrı bir uygulama sayar: v1.5'i kurun, izinleri ve klasörü yeniden
+> verin, sonra eski uygulamayı kaldırın (önce *Ayarlar → Güvenlik → Cihaz yöneticisi uygulamaları* bölümünden devre dışı
+> bırakın). İkisi birlikte açık kalmamalıdır.
+
 ### İlk açılışta
 1. **Sistem optimizasyonu** sorusuna Evet/Hayır deyin.
 2. **Cihaz yöneticisi** yetkisini etkinleştirin (şarj çıkarılınca ekranı kapatabilmek için).
@@ -160,6 +165,11 @@ Bu durumda o dosyaların adından emojileri silin (Video Müzik İndirici'nin **
 
 ## 📝 Sürüm geçmişi
 
+### v1.5
+- Paket adı `io.github.mehmet_cizmeci.videoloop` oldu; eski sürümün üzerine güncellenmez (bkz. [Kurulum](#-kurulum)).
+- Proje MIT lisansıyla lisanslandı.
+- F-Droid için mağaza bilgileri ve derleme ayarları eklendi ([ayrıntılar](docs/FDROID.md)).
+
 ### v1.4
 - **Araç / Bluetooth kontrolü (Android 8+):** Araç multimedya sistemi, Bluetooth kulaklık ve kumandadan oynat, duraklat,
   sonraki ve önceki komutları artık çalışıyor (çocuk kilidi aktifken de). Araç ekranında video adı görünür.
@@ -219,7 +229,7 @@ Yayın (release) APK'ları için:
 ```
 
 Çıktılar `app/build/outputs/apk/release/` ve `app_legacy/build/outputs/apk/release/` klasörlerindedir. Yayın anahtarı
-(`%USERPROFILE%\.imza\videoloop-imza.properties`) bilgisayarda varsa APK'lar onunla, yoksa debug anahtarıyla imzalanır.
+(`%USERPROFILE%\.imza\videoloop-imza.properties`) bilgisayarda varsa APK'lar onunla imzalanır, yoksa imzasız çıkar (denemek için `assembleDebug` kullanın).
 Anahtar ve parolalar depoda **bulunmaz**. Ayrıntılar: [Dijital İmza Rehberi](docs/IMZALAMA.md).
 
 ### Proje yapısı
@@ -237,3 +247,9 @@ videoloop/
 ```
 
 Her iki uygulamanın arayüzü kodla oluşturulur (XML yerleşim dosyası yoktur).
+
+---
+
+## 📄 Lisans
+
+[MIT](LICENSE) © 2026 mehmet-cizmeci

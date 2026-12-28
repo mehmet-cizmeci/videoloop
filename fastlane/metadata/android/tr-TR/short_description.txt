@@ -1,0 +1,1 @@
+Klasördeki videoları döngüde oynatan çocuk kilitli oynatıcı

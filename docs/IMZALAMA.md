@@ -113,7 +113,7 @@ videoloop'ta anahtar ve parolası depo dışında, şu klasörde durur:
 %USERPROFILE%\.imza\videoloop-imza.properties      ← yol, takma ad ve parolalar
 ```
 
-Gradle derlemesi (`app` ve `app_legacy`) bu dosyayı okur ve release APK'larını yayın anahtarıyla imzalar. Dosya yoksa (ör. başka bir geliştiricinin bilgisayarında) release derlemesi debug anahtarıyla imzalanır ve uyarı yazılır.
+Gradle derlemesi (`app` ve `app_legacy`) bu dosyayı okur ve release APK'larını yayın anahtarıyla imzalar. Dosya yoksa (ör. başka bir geliştiricinin bilgisayarında) release derlemesi imzasız çıkar ve uyarı yazılır.
 
 ```bat
 gradlew assembleRelease

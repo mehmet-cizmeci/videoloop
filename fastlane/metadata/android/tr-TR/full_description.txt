@@ -1,0 +1,19 @@
+Video Döngü, telefonu veya tableti çocuklar için basit bir video ekranına dönüştürür. Seçtiğiniz klasördeki bütün videoları karışık sırayla, sürekli döngüde oynatır ve çocuğun oynatıcıdan çıkmasını engeller.
+
+<b>Özellikler</b>
+<ul>
+<li>Klasördeki videoları karışık ve kesintisiz oynatma: mp4, mkv, 3gp, webm, mov, avi (cihazın desteklediği kodekler)</li>
+<li>Çocuk kilidi: kilitliyken dokunmalar etkisizdir; açmak için ekrana art arda 5 kez dokunun</li>
+<li>30 saniye dokunulmazsa otomatik kilit (süresi ayarlanabilir)</li>
+<li>Cihaz açılınca veya şarja takılınca başlar; şarjdan çıkınca 30 saniye sonra durur ve ekranı kapatır</li>
+<li>Bluetooth kumanda, kulaklık ve araç medya tuşlarıyla çalışır</li>
+</ul>
+
+<b>İzinler</b>
+<ul>
+<li>Diğer uygulamaların üzerinde göster: kilitli videoyu her şeyin üstünde tutar</li>
+<li>Cihaz yöneticisi (yalnızca ekran kilitleme): şarj çıkarılınca ekranı kapatır. Uygulamayı kaldırmadan önce sistem ayarlarından devre dışı bırakın</li>
+<li>Arka plan uygulamalarını kapatma: yalnızca isteğe bağlı sistem optimizasyonunu kabul ederseniz kullanılır</li>
+</ul>
+
+Uygulama internet izni istemez; reklam ve izleme içermez.
